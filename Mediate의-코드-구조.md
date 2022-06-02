@@ -23,3 +23,11 @@ scheduler: 도메인에 종속된 스케줄러들의 모음
 ![image](https://user-images.githubusercontent.com/25299428/171566265-74b9492a-217d-4751-9806-2293fd22af7e.png)
 
 query, command는 조회와 수정, 삭제, 생성의 역할로 구분합니다.
+
+이 방식의 좋은 점은 도메인 서비스가 비즈니스 로직으로 추상화 되어 있기 때문에 스프링에서 제공하는 다양한 기술을 접목시킬 수 있습니다. 대표적으로 스프링 AOP나 캐싱을 서비스 레이어에 걸 수 있습니다. 아래 코드를 예시로 들어보겠습니다.
+
+![image](https://user-images.githubusercontent.com/25299428/171567658-5d35a686-fba9-4ac2-93b2-93febebfa6b5.png)
+
+1. accountService, tutorService, tuteeService 입장에서 email로 엔티티를 조회하는 로직은 재사용될 수 있는 로직입니다.
+
+2. 유저의 이메일을 key로 하여 캐싱을 수행할 수도 있습니다.
