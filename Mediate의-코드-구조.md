@@ -4,11 +4,17 @@
 ![image](https://user-images.githubusercontent.com/25299428/171565849-61a07ae3-da13-4c54-a3db-89c9ab48b85f.png)
 ### 패키지 구조 설명
 annotation: 도메인에서 사용하는 어노테이션
+
 application: 도메인의 비즈니스 로직
+
 controller: 도메인에 요청하기 위한 컨트롤러
+
 domain: 도메인 엔티티 및 종속된 파생 클래스
+
 infra: 특정 기술에 종속된 구현체
+
 resolver: 스프링의 Argument Resolver를 관리
+
 scheduler: 도메인에 종속된 스케줄러들의 모음 
 
 ## 한 서비스가 여러 서비스를 참조해야 하는 상황
